@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="openMpDemoCPP/openMpDemoCPP.vcxproj" Id="e2ef9a83-fded-481d-85be-354c638e7ff4" />
+</Solution>
